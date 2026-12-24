@@ -1,5 +1,11 @@
 # @deegital/nuxt-trustup-io-translations
 
+## 0.0.18
+
+### Patch Changes
+
+- be4f73a: Wait for the first translations before mounting the app, so texts computed once at setup are never stuck on their keys.
+
 ## 0.0.17
 
 ### Patch Changes
