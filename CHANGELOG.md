@@ -1,5 +1,11 @@
 # @deegital/nuxt-trustup-io-translations
 
+## 0.0.19
+
+### Patch Changes
+
+- 160381b: Mount the app without waiting for the translations: they are applied as soon as they arrive.
+
 ## 0.0.18
 
 ### Patch Changes
