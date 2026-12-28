@@ -1,5 +1,11 @@
 # @deegital/nuxt-trustup-io-translations
 
+## 0.0.20
+
+### Patch Changes
+
+- a4762f9: Published through npm trusted publishing (GitHub Actions OIDC), no npm token.
+
 ## 0.0.19
 
 ### Patch Changes
